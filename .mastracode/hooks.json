@@ -1,0 +1,35 @@
+{
+  "UserPromptSubmit": [
+    {
+      "type": "command",
+      "command": "if [ -f operation-log.md ]; then echo '[operation-logger] Active operation log detected. If you have not read operation-log.md in this conversation, read it now to restore context before proceeding.'; fi",
+      "timeout": 5000,
+      "description": "Remind agent about active operation log on every user message"
+    }
+  ],
+  "PreToolUse": [
+    {
+      "type": "command",
+      "command": "cat operation-log.md 2>/dev/null | head -15 || true",
+      "matcher": { "tool_name": "Write|Edit|Bash|Read|Glob|Grep" },
+      "timeout": 5000,
+      "description": "Read Running Summary before tool use"
+    }
+  ],
+  "PostToolUse": [
+    {
+      "type": "command",
+      "command": "if [ -f operation-log.md ]; then echo '[operation-logger] Log what you just did in operation-log.md. If this is every 5th operation, also update the Running Summary.'; fi",
+      "matcher": { "tool_name": "Write|Edit" },
+      "description": "Remind to log operation after file changes"
+    }
+  ],
+  "Stop": [
+    {
+      "type": "command",
+      "command": "sh .mastracode/skills/operation-logger/scripts/check-log-complete.sh 2>/dev/null || sh ~/.mastracode/skills/operation-logger/scripts/check-log-complete.sh 2>/dev/null || true",
+      "timeout": 10000,
+      "description": "Check Final Summary is filled in before stopping"
+    }
+  ]
+}

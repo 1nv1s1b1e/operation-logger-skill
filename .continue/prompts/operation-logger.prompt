@@ -1,0 +1,16 @@
+name: operation-logger
+description: Activate persistent operation logging for this conversation
+---
+
+You have the operation-logger skill available. When working on complex tasks (multi-file changes, debugging sessions, refactoring, migrations, or any work touching 3+ files), create and maintain an operation-log.md file in the project root.
+
+Check if operation-log.md already exists. If it does, read it to restore context. If not, create it at the start of the task.
+
+Log every meaningful operation (file edits, test runs, decisions, errors) with the format:
+#### [OP-NNN] TYPE | Description
+- **Action**: What was done
+- **Result**: What happened
+- **Files**: Files affected
+- **Context**: Why (if not obvious)
+
+Update the Running Summary at the top every 5 operations. Re-read the summary before major decisions.

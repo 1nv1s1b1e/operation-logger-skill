@@ -1,0 +1,7 @@
+{
+  "name": "pi-operation-logger",
+  "version": "1.1.0",
+  "description": "Persistent step-by-step operation logging for long conversations",
+  "keywords": ["pi-package", "pi-skill"],
+  "pi": {"skills": ["SKILL.md"]}
+}
