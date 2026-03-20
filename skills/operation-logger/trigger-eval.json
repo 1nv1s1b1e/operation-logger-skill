@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "query": "我需要重构整个用户认证模块，涉及到大概十几个文件的修改，包括middleware、路由、数据库模型和测试。这个工作量不小，请帮我一步步来，我怕到后面你会忘记前面改了什么",
+    "should_trigger": true,
+    "rationale": "Multi-file refactor with explicit concern about forgetting earlier changes - perfect use case"
+  },
+  {
+    "id": 2,
+    "query": "帮我调试一下这个生产环境的内存泄漏问题，我已经排查了两天了。日志在 /var/log/app/ 下面，涉及到 Redis 连接池和 WebSocket 连接管理。需要你仔细记录每一步排查过程",
+    "should_trigger": true,
+    "rationale": "Complex debugging session with explicit request to record each step"
+  },
+  {
+    "id": 3,
+    "query": "I'm building a new microservice from scratch - needs REST API endpoints, database migrations, Docker setup, CI/CD pipeline, and integration tests. This will take a while, let's track what we do",
+    "should_trigger": true,
+    "rationale": "Multi-step project creation with explicit request to track work"
+  },
+  {
+    "id": 4,
+    "query": "我们来做一个比较大的功能：给现有的电商系统加上优惠券模块。要改数据库、后端API、前端组件，还要写测试。上次类似的改动你到后面就忘了前面的设计决策了",
+    "should_trigger": true,
+    "rationale": "Large feature addition spanning multiple layers, user references past context loss"
+  },
+  {
+    "id": 5,
+    "query": "help me migrate this legacy Express.js app to Fastify - there are about 30 route files, custom middleware, and a bunch of plugins that need alternatives. I want to make sure we don't lose track of which files have been migrated and which haven't",
+    "should_trigger": true,
+    "rationale": "Large-scale migration with tracking concern"
+  },
+  {
+    "id": 6,
+    "query": "我需要对项目做一次全面的安全审计，检查所有API端点的认证、输入验证、SQL注入、XSS等问题，然后逐个修复。这个过程请帮我详细记录下来，方便后续写安全报告",
+    "should_trigger": true,
+    "rationale": "Security audit spanning many files with explicit logging request for report"
+  },
+  {
+    "id": 7,
+    "query": "let's set up the entire monitoring stack for our k8s cluster - prometheus, grafana dashboards, alertmanager rules, and custom exporters. There's a lot of config files to create and I need to keep track of what's been configured",
+    "should_trigger": true,
+    "rationale": "Multi-component infrastructure setup with tracking need"
+  },
+  {
+    "id": 8,
+    "query": "我要把项目从 JavaScript 迁移到 TypeScript，大概有五六十个文件要改，还要配置tsconfig、处理类型定义、升级依赖。请记录每个文件的迁移状态",
+    "should_trigger": true,
+    "rationale": "Large-scale migration with explicit request to record per-file status"
+  },
+  {
+    "id": 9,
+    "query": "这个项目的性能有问题，我需要你帮我做一轮完整的性能优化：分析慢查询、优化前端bundle size、加CDN缓存、数据库索引调优。工作量不小，需要分步进行",
+    "should_trigger": true,
+    "rationale": "Multi-faceted performance optimization across multiple domains"
+  },
+  {
+    "id": 10,
+    "query": "帮我把这个 README 里的拼写错误修一下",
+    "should_trigger": false,
+    "rationale": "Single trivial fix - no need for operation logging"
+  },
+  {
+    "id": 11,
+    "query": "这个函数的返回类型是什么？帮我看一下 src/utils/format.ts",
+    "should_trigger": false,
+    "rationale": "Simple question about a single file - no multi-step work"
+  },
+  {
+    "id": 12,
+    "query": "add a console.log statement at line 42 of server.js to debug the request body",
+    "should_trigger": false,
+    "rationale": "Single trivial edit - no logging needed"
+  },
+  {
+    "id": 13,
+    "query": "帮我写一个计算斐波那契数列的函数，用Python",
+    "should_trigger": false,
+    "rationale": "Simple single-function coding task"
+  },
+  {
+    "id": 14,
+    "query": "what's the difference between useEffect and useLayoutEffect in React?",
+    "should_trigger": false,
+    "rationale": "Knowledge question, no task to log"
+  },
+  {
+    "id": 15,
+    "query": "帮我在 .gitignore 里加上 .env 和 node_modules",
+    "should_trigger": false,
+    "rationale": "Single-file quick edit"
+  },
+  {
+    "id": 16,
+    "query": "run npm test and tell me if anything fails",
+    "should_trigger": false,
+    "rationale": "Single command execution"
+  },
+  {
+    "id": 17,
+    "query": "帮我创建一个任务规划文档来记录接下来要做的事情",
+    "should_trigger": false,
+    "rationale": "Near-miss: wants a planning document, not operation logging. Planning-with-files is better fit"
+  },
+  {
+    "id": 18,
+    "query": "我想要一个能自动生成项目文档的工具",
+    "should_trigger": false,
+    "rationale": "Near-miss: wants documentation generation, not operation logging"
+  },
+  {
+    "id": 19,
+    "query": "帮我review一下这个PR的代码变更，PR链接是 https://github.com/our-org/app/pull/142",
+    "should_trigger": false,
+    "rationale": "Code review task - single activity, not multi-step"
+  },
+  {
+    "id": 20,
+    "query": "给这个组件加个loading状态，当数据还在请求的时候显示spinner",
+    "should_trigger": false,
+    "rationale": "Small feature addition to a single component - borderline but probably too small for logging"
+  }
+]

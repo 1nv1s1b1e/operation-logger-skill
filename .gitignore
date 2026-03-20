@@ -1,0 +1,22 @@
+# Planning files (working artifacts, not part of the skill)
+task_plan.md
+findings.md
+progress.md
+operation-log.md
+operation-summary.md
+
+# Build artifacts
+*.skill
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Eval working files
+win-eval.py

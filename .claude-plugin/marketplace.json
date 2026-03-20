@@ -1,0 +1,18 @@
+{
+  "name": "operation-logger-skill",
+  "owner": {
+    "name": "1nv1s1b1e",
+    "url": "https://github.com/1nv1s1b1e"
+  },
+  "plugins": [
+    {
+      "name": "operation-logger",
+      "source": "./",
+      "description": "Persistent step-by-step operation logging for long conversations and complex tasks. Creates operation-log.md to record every step, decision, and error.",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/operation-logger"
+      ]
+    }
+  ]
+}

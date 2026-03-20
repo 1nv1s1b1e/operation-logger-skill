@@ -1,0 +1,17 @@
+{
+  "name": "operation-logger",
+  "version": "1.0.0",
+  "description": "Persistent step-by-step operation logging for long conversations and complex tasks. Creates and maintains operation-log.md to prevent context loss.",
+  "author": {
+    "name": "1nv1s1b1e"
+  },
+  "license": "MIT",
+  "keywords": [
+    "operation-logging",
+    "context-preservation",
+    "step-tracking",
+    "session-recording",
+    "long-conversation",
+    "persistent-memory"
+  ]
+}
